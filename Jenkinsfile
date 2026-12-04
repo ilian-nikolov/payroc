@@ -33,7 +33,6 @@ pipeline {
         stage('Deploy') {
             steps {
                 echo "Deploying version ${params.VERSION} "
-                echo "Deploying with ${bb9bd09d-d2ef-41ab-89fc-e0409adaeeb7}"
             }
         }
     }
