@@ -23,7 +23,7 @@ pipeline {
         stage('Test') {
             when {
                 expression {
-                    BRANCH_NAME == 'master' || BRANCH_NAME == 'dev'
+                    env.GIT_BRANCH in ['origin/master', 'origin/dev']
                 }
             }
             steps {
