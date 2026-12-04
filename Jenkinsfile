@@ -38,13 +38,13 @@ pipeline {
     }
     post {
         always {
-            // always execute this, i.e. send an email with the result
+            echo 'This is always executed'
         }
         success {
-            //
+            echo 'The build completed successfully'
         }
         failure {
-            // 
+            echo 'The build has failed'
         }
     }
 }
